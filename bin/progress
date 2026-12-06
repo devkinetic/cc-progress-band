@@ -1,0 +1,7 @@
+#!/bin/sh
+# progress ID DONE TOTAL [LABEL] [NOTE]   report a job to the progress band
+# progress ID --clear                     remove it
+dir="$HOME/.claude/progress"; mkdir -p "$dir"; f="$dir/$1.json"
+[ "$2" = "--clear" ] && { rm -f "$f"; exit 0; }
+esc() { printf '%s' "$1" | sed 's/\\/\\\\/g; s/"/\\"/g'; }
+printf '{"label":"%s","done":%d,"total":%d,"note":"%s"}\n' "$(esc "${4:-$1}")" "$2" "$3" "$(esc "$5")" > "$f.tmp" && mv "$f.tmp" "$f"

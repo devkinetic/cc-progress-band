@@ -1,0 +1,7 @@
+{
+  "name": "progress-band",
+  "version": "0.1.0",
+  "description": "Progress bars above the prompt, fed by any script writing ~/.claude/progress/<id>.json",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

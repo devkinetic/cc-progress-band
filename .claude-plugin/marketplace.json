@@ -1,0 +1,5 @@
+{
+  "name": "cc-progress-band",
+  "owner": { "name": "devkinetic" },
+  "plugins": [{ "name": "progress-band", "source": "./" }]
+}
